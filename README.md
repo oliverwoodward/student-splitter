@@ -134,5 +134,3 @@ student-splitter/
 - Dark mode support
 
 ---
-
-Made with 💜 for students
